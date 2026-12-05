@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/brand/mark.svg" />
+    <meta name="theme-color" content="#F7F3EA" />
+
+    <!--
+      Defaults, used before React runs and by anything that does not execute
+      JavaScript. Each page replaces these with its own once loaded.
+    -->
+    <title data-default-seo>Private Chef &amp; Weekly Meal Prep in London, Ontario | Cooked by Alex</title>
+    <meta
+      data-default-seo
+      name="description"
+      content="Alex cooks a week of dinners in your own kitchen — shopping, cooking and clean-up included, portioned and labelled for your fridge. London, Ontario and area."
+    />
+    <link data-default-seo rel="canonical" href="https://cookedbyalex.com/" />
+
+    <meta data-default-seo property="og:site_name" content="Cooked by Alex" />
+    <meta
+      data-default-seo
+      property="og:title"
+      content="Private Chef &amp; Weekly Meal Prep in London, Ontario | Cooked by Alex"
+    />
+    <meta
+      data-default-seo
+      property="og:description"
+      content="A week of dinners cooked in your own kitchen. Shopping, cooking and clean-up included. London, Ontario and the surrounding area."
+    />
+    <meta data-default-seo property="og:type" content="website" />
+    <meta data-default-seo property="og:url" content="https://cookedbyalex.com/" />
+    <meta data-default-seo property="og:image" content="https://cookedbyalex.com/brand/business-card.jpg" />
+    <meta data-default-seo property="og:image:alt" content="Cooked by Alex — Private Chef &amp; Catering" />
+    <meta data-default-seo property="og:locale" content="en_CA" />
+
+    <meta data-default-seo name="twitter:card" content="summary_large_image" />
+    <meta
+      data-default-seo
+      name="twitter:title"
+      content="Private Chef &amp; Weekly Meal Prep in London, Ontario | Cooked by Alex"
+    />
+    <meta
+      data-default-seo
+      name="twitter:description"
+      content="A week of dinners cooked in your own kitchen. London, Ontario and the surrounding area."
+    />
+    <meta data-default-seo name="twitter:image" content="https://cookedbyalex.com/brand/business-card.jpg" />
+
+    <meta name="geo.region" content="CA-ON" />
+    <meta name="geo.placename" content="London, Ontario" />
+
+    <!--
+      A fallback copy of the business, for anything that neither runs
+      JavaScript nor reads the prerendered pages. businessJsonLd() in
+      src/seo.ts is the live one — it renders on every page, and replaces this
+      as soon as React runs, so the two can never both be in the document.
+    -->
+    <script data-default-seo type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Caterer",
+        "@id": "https://cookedbyalex.com/#business",
+        "name": "Cooked by Alex",
+        "description": "Private chef cooking a week of dinners in your own kitchen, plus private dinners and events, in London, Ontario and the surrounding area.",
+        "url": "https://cookedbyalex.com",
+        "image": "https://cookedbyalex.com/brand/business-card.jpg",
+        "logo": "https://cookedbyalex.com/brand/mark.svg",
+        "email": "cookedbyalex93@gmail.com",
+        "telephone": "+15192824739",
+        "priceRange": "$$",
+        "sameAs": ["https://instagram.com/cooked_by_alex_93"],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "London",
+          "addressRegion": "ON",
+          "addressCountry": "CA"
+        },
+        "areaServed": {
+          "@type": "GeoCircle",
+          "geoMidpoint": {
+            "@type": "GeoCoordinates",
+            "latitude": 42.9849,
+            "longitude": -81.2453
+          },
+          "geoRadius": "50000",
+          "description": "London, Ontario and the surrounding area"
+        }
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Yellowtail&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
